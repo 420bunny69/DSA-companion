@@ -178,4 +178,4 @@ If you encounter any issues or have questions:
 
 **Happy Coding! 🚀**
 
-*This extension is designed to help you learn DSA concepts better by providing intelligent guidance without spoiling the learning experience*
+*This extension is designed to help you learn DSA concepts better by providing intelligent guidance without spoiling the learning experience.*
